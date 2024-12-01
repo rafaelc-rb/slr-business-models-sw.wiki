@@ -15,7 +15,7 @@ The SLR followed established guidelines, primarily those of Peterson et al. The 
 
 ## Results
 - Total studies retrieved: 2784.
-- Classified studies: 261.
+- Classified studies: 261 out of 2784 retrieved.
   - Duplicated studies identified and removed: 204.
   - Excluded studies (did not meet inclusion criteria): 27.
   - Included studies: 30.
