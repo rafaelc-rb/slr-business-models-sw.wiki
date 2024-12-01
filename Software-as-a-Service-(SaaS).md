@@ -8,4 +8,4 @@ Learn more about SaaS:
 - [SaaS Characteristics](SaaS-Characteristics)
 - [Why Choose SaaS](Why-Choose-SaaS)
 - [SaaS Success Factors and Challenges](SaaS-Success-Factors-and-Challenges)
-- [Mitigation Practices for SaaS Challenges][Mitigation-Practices-for-SaaS-Challenges)
+- [Mitigation Practices for SaaS Challenges](Mitigation-Practices-for-SaaS-Challenges)
