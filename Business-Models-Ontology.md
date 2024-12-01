@@ -1,5 +1,5 @@
 1. [Software-as-a-Service (SaaS)](Software-as-a-Service-(SaaS))
-2. [Multi-tenant Software-as-a-Service (SaaS)](Multi-tenant-Software-as-a-Service-(SaaS))
+2. [Multi-Tenant Software-as-a-Service (MTSaaS)](Multi-Tenant-Software-as-a-Service-(MTSaaS))
 3. [Free-to-Play (F2P)](Free-to-Play-(F2P))
 4. [Service publish/subscribe model](Service-publish-subscribe-model)
 5. [Original Equipment Manufacturer (OEM)](Original-Equipment-Manufacturer-(OEM))
