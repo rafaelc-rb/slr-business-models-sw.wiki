@@ -15,10 +15,13 @@ The SLR followed established guidelines, primarily those of Peterson et al. The 
 
 ## Results
 - Total studies retrieved: 2784.
-- Classified studies: (30/2784).
-- Evaluated studies: (12/30).
-- Accepted studies: 10.
-- Rejected studies: 2.
-- Identified business models: 27, with SaaS as the most prominent.
+- Classified studies: 261.
+  - Duplicated studies identified and removed: 204.
+  - Excluded studies (did not meet inclusion criteria): 27.
+  - Included studies: 30.
+- Evaluated studies: 12 out of 30 included.
+  - Accepted studies: 10 (met all quality criteria and were highly relevant).
+  - Rejected studies: 2 (did not meet minimum quality requirements).
+- Identified business models: 27 unique models, highlighting trends in the software industry.
 
 The results of this study contributed to the creation of a structured [Business Models Ontology](Business-Models-Ontology), available in the wiki for detailed exploration of the findings.
