@@ -1,27 +1,21 @@
-# Business model ontology!
-1. [Software-as-a-Service (SaaS)](Software-as-a-Service-(SaaS))
-2. [Multi-tenant Software-as-a-Service (SaaS)](Multi-tenant-Software-as-a-Service-(SaaS))
-3. [Free-to-Play (F2P)](Free-to-Play-(F2P))
-4. [Service publish/subscribe model](Service-publish-subscribe-model)
-5. [Original Equipment Manufacturer (OEM)](Original-Equipment-Manufacturer-(OEM))
-6. [Distributor model](Distributor-model)
-7. [Value-Added Reseller (VAR)](Value-Added-Reseller-(VAR))
-8. [Independent Software Vendor (ISV)](Independent-Software-Vendor-(ISV))
-9. [Business-to-Networks (B2N)](Business-to-Networks-(B2N))
-10. [Business-to-Public Administration (B2P)](Business-to-Public-Administration-(B2P))
-11. [Business-to-Business (B2B)](Business-to-Business-(B2B))
-12. [Business-to-Consumer (B2C)](Business-to-Consumer-(B2C))
-13. [Digital health ecosystem model](Digital-health-ecosystem-model)
-14. [Infrastructure-as-a-Service (IaaS)](Infrastructure-as-a-Service-(IaaS))
-15. [Platform-as-a-Service (PaaS)](Platform-as-a-Service-(PaaS))
-16. [Open cloud marketplace model](Open-cloud-marketplace-model)
-17. [Monthly subscription model with iterative agreements](Monthly-subscription-model-with-iterative-agreements)
-18. [Traditional fixed-scope estimation model](Traditional-fixed-scope-estimation-model)
-19. [Agile-based subscription model for custom software development](Agile-based-subscription-model-for-custom-software-development)
-20. [E-commerce and advertising-based profit models integrated into pet apps](E-commerce-and-advertising-based-profit-models-integrated-into-pet-apps)
-21. [Social entrepreneurship model for addressing stray pet issues](Social-entrepreneurship-model-for-addressing-stray-pet-issues)
-22. [Robot-as-a-Service (RaaS)](Robot-as-a-Service-(RaaS))
-23. [Model-as-a-Service (MaaS)](Model-as-a-Service-(MaaS))
-24. [Data-as-a-Service (DaaS)](Data-as-a-Service-(DaaS))
-25. [AI-as-a-Service (AIaaS)](AI-as-a-Service-(AIaaS))
-26. [System Integrator (SI)](System-Integrator-(SI))
+# Systematic Literature Review on Software Business Models
+
+This repository documents the findings of a Systematic Literature Review (SLR) focused on software business models. The study aimed to identify, map, and categorize business models applied in the software industry over the last decade (2014–2024), analyzing their characteristics, challenges, and market trends.
+
+## Objectives
+- Identify which business models are commonly used in the software industry.
+- Understand the factors influencing the choice of a software business model.
+- Highlight emerging trends in software business models from recent literature.
+- Explore success factors and challenges faced by companies implementing these models.
+- Identify practices to mitigate challenges during the implementation of software business models.
+- Describe the key characteristics of each identified business model.
+
+## Methodology
+The SLR followed established guidelines, primarily those of Peterson et al. The process included defining research questions, performing a comprehensive search in digital libraries (ACM, IEEE Xplore, Scopus), and applying strict inclusion and exclusion criteria to filter relevant studies.
+
+## Results
+- Total studies retrieved: 2784.
+- Studies selected for analysis: 30.
+- Identified business models: 27, with SaaS as the most prominent.
+
+The results of this study contributed to the creation of a structured [Business Models Ontology](Business-Models-Ontology), available in the wiki for detailed exploration of the findings.
